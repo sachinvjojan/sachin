@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Operation Duo Date 💖</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Orbitron", sans-serif;
+    background: #0f0f0f;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 50px 20px;
+    background-image: linear-gradient(135deg, #111 25%, #191919 100%);
+  }
+
+  h1 {
+    color: #ff4655;
+    font-size: 2.2em;
+    letter-spacing: 2px;
+  }
+
+  .card {
+    max-width: 500px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid #ff4655;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 0 20px rgba(255, 70, 85, 0.3);
+  }
+
+  .mission {
+    font-size: 1.1em;
+    margin: 20px 0;
+    line-height: 1.6em;
+  }
+
+  button {
+    background-color: #ff4655;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    color: white;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background-color: #ff6b7a;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 70, 85, 0.6);
+  }
+
+  .accepted {
+    display: none;
+    font-size: 1.2em;
+    color: #6df06d;
+    margin-top: 25px;
+  }
+
+  footer {
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #aaa;
+  }
+</style>
+</head>
+<body>
+
+  <h1>🎮 OPERATION DUO DATE 🎮</h1>
+
+  <div class="card">
+    <p><strong>Agent:</strong> <span id="agentName">Your Girlfriend 💕</span></p>
+    <p><strong>Mission:</strong> Duo Date Night</p>
+    <p class="mission">
+      Time: Tonight at 8 PM<br>
+      Location: Valorant HQ (aka Our Lobby)<br>
+      Objective: Win rounds & steal hearts 💘<br>
+      Reward: 1 (one) loving boyfriend + snacks
+    </p>
+
+    <button onclick="acceptMission()">ACCEPT MISSION</button>
+    <p class="accepted" id="acceptedText">💖 Mission Accepted! See you in queue, Agent. 💖</p>
+  </div>
+
+  <footer>© 2025 Valorant Ops | Made with ❤️ by Your Name</footer>
+
+  <script>
+    function acceptMission() {
+      document.getElementById("acceptedText").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
